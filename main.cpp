@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 void parity_count() {
     int evens = 0, odds = 0;
     for (int i = 1; i <= 20; ++i) {
@@ -33,17 +27,18 @@ void square_value() {
 }
 
 extern "C" int bright_fjord();
-extern "C" void frost_orbit();
-extern "C" void vivid_orbit();
-extern "C" void swift_beacon();
+extern "C" void mellow_orbit();
+extern "C" void lucid_beacon();
+extern "C" void vivid_delta();
+extern "C" void eager_thorn();
 
 int main() {
-    sum_range();
     parity_count();
     count_bits();
     square_value();
-    frost_orbit();
-    vivid_orbit();
-    swift_beacon();
+    mellow_orbit();
+    lucid_beacon();
+    vivid_delta();
+    eager_thorn();
     return bright_fjord();
 }
