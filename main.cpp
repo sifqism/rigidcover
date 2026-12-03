@@ -26,19 +26,30 @@ void square_value() {
     (void)square;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
 extern "C" int bright_fjord();
-extern "C" void mellow_orbit();
-extern "C" void lucid_beacon();
-extern "C" void vivid_delta();
-extern "C" void eager_thorn();
+extern "C" void brisk_crescent();
+extern "C" void quiet_thicket();
 
 int main() {
     parity_count();
     count_bits();
     square_value();
-    mellow_orbit();
-    lucid_beacon();
-    vivid_delta();
-    eager_thorn();
+    sum_range();
+    arithmetic_sum();
+    brisk_crescent();
+    quiet_thicket();
     return bright_fjord();
 }
